@@ -332,6 +332,18 @@ ul {
   gap: 14px;
 }
 
+.catalogue-actions {
+  justify-content: center;
+  margin-top: 36px;
+}
+
+.catalogue-note {
+  text-align: center;
+  margin-top: 16px;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
 .hero-card {
   background: var(--bg-page);
   border: 1px solid var(--border-color);
