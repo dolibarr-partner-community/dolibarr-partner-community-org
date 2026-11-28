@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolibarr Partner Community — Modules communautaires &amp; Gouvernance ouverte</title>
+  <meta name="description" content="Association dédiée à la maintenance et à la création de modules communautaires Dolibarr libres, gratuits et maintenus collectivement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand">
+        <img src="assets/logo.svg" alt="Logo Dolibarr Partner Community">
+        <span class="brand-text">
+          <span>Dolibarr Partner Community</span>
+          <span class="brand-sub">Écosystème &amp; Modules Communautaires</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#vision">Vision</a>
+        <a href="#regles">Règles de dépôt</a>
+        <a href="#processus">Commissions &amp; Qualité</a>
+        <a href="#gouvernance">Gouvernance</a>
+      </nav>
+
+      <a href="#regles" class="header-cta">
+        Déposer un module
+      </a>
+    </div>
+  </header>
+
+  <main id="accueil">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="badge badge-blue">Association communautaire Dolibarr</span>
+          </div>
+          <h1>Maintenir et créer des modules <span>reconnus par toute la communauté</span></h1>
+          <p class="hero-lead">
+            Dolibarr Partner Community élargit l'écosystème en donnant un rôle actif aux entreprises et professionnels.
+            Chaque membre apporte un réseau, un territoire ou une compétence pour bâtir des modules libres, durables et intercompatibles.
+          </p>
+          <div class="hero-actions">
+            <a href="#regles" class="btn btn-primary">Consulter les règles de dépôt</a>
+            <a href="#gouvernance" class="btn btn-secondary">Découvrir le bureau</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Écosystème des domaines">
+          <div class="hero-card-title">Un écosystème, trois espaces complémentaires</div>
+          <div class="domain-list">
+            <div class="domain-item">
+              <span class="domain-tld">.org</span>
+              <div>
+                <h3>dolibarr-partner-community.org</h3>
+                <p>Mettre en avant la communauté, la coopération et les projets partagés.</p>
+              </div>
+            </div>
+            <div class="domain-item">
+              <span class="domain-tld fr">.fr</span>
+              <div>
+                <h3>dolibarr-partner-community.fr</h3>
+                <p>Afficher un ancrage français lorsque l'activité et les membres sont principalement en France.</p>
+              </div>
+            </div>
+            <div class="domain-item">
+              <span class="domain-tld com">.com</span>
+              <div>
+                <h3>dolibarr-partner-community.com</h3>
+                <p>Présenter des services ou une offre commerciale commune aux membres du GIE.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section id="vision" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Notre mission</span>
+          <h2>Ouvrir de nouvelles portes à l'écosystème Dolibarr</h2>
+          <p>
+            Complémentaire à l'association historique, notre structure mobilise de nouveaux profils techniques et métiers,
+            avec quelques membres passerelles pour assurer un lien fluide entre les deux associations.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Force collective &amp; Territoires</h3>
+            <p>
+              Recruter des entreprises et professionnels que l'association actuelle mobilise peu.
+              Chaque nouveau membre apporte son réseau, son savoir-faire et sa présence terrain.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Accueil de modules pragmatique</h3>
+            <p>
+              Héberger les projets libres, gratuits et utiles à plus d'une entreprise qui sont refusés ou pas encore éligibles
+              dans <code>dolibarr-community-modules</code>.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Qualité, UI/UX &amp; Pérennité</h3>
+            <p>
+              CI Dolibarr allégée, revue UI/UX systématique avant release, intercompatibilité des versions
+              et maintien actif grâce aux commissions et au programme LTS.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Règles de dépôt -->
+    <section id="regles" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Règles de dépôt</span>
+          <h2>Quels projets peuvent rejoindre le dépôt ?</h2>
+          <p>
+            Tout projet libre, gratuit et utile à plus d'une entreprise peut candidater s'il respecte nos critères d'éligibilité et nos règles techniques.
+          </p>
+        </div>
+
+        <div class="rules-tabs" role="tablist" aria-label="Catégories de règles">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="tab-eligibilite">Éligibilité (Accepté / Refusé)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="tab-lifecycle">Gestion, POC &amp; Archivage</button>
+        </div>
+
+        <!-- Tab 1: Accepté / Refusé -->
+        <div id="tab-eligibilite" class="tab-panel active" role="tabpanel">
+          <div class="rules-split">
+            <div class="rule-box accepted">
+              <div class="rule-box-header">
+                <h3>Ce qui peut entrer</h3>
+                <span class="badge badge-green">Accepté</span>
+              </div>
+              <ul class="check-list">
+                <li><strong>Modules métier ou de niche</strong> que le dépôt communautaire classique écarte.</li>
+                <li><strong>Jeunes modules DoliStore</strong> n'ayant pas encore les 6 mois de publication exigés (ou non publiés sur DoliStore).</li>
+                <li><strong>Modules avec clés API direct fournisseur</strong> nécessaires à l'intégration métier.</li>
+                <li><strong>Critères spécifiques</strong> ne remplissant pas le périmètre du dépôt communautaire (souveraineté, obligation légale, interface complexe, cybersécurité).</li>
+                <li><strong>Projets hors modules</strong> : modèles PDF, connecteurs externes, scripts d'installation, de migration ou d'import, outils de développement et de test pour Dolibarr.</li>
+              </ul>
+            </div>
+
+            <div class="rule-box refused">
+              <div class="rule-box-header">
+                <h3>Ce qui est refusé</h3>
+                <span class="badge badge-red">Refusé</span>
+              </div>
+              <ul class="check-list">
+                <li><strong>Modules payants ou freemium</strong> : aucun module payant, ni gratuit avec fonctionnalités débloquées contre paiement ou clé de licence.</li>
+                <li><strong>Doublons fonctionnels</strong> : un module faisant la même chose qu'un projet déjà présent — on contribue à l'existant.</li>
+                <li><strong>Données sensibles</strong> : tout dépôt contenant des données clients, identifiants, clés privées ou mots de passe.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Lifecycle -->
+        <div id="tab-lifecycle" class="tab-panel" role="tabpanel">
+          <div class="lifecycle-grid">
+            <article class="lifecycle-card">
+              <span class="lifecycle-step">Quota &amp; POC</span>
+              <h3>Maximum 3 dépôts</h3>
+              <p>
+                Au-delà de 3 dépôts, un tag <code>POC</code> est appliqué. Il faut justifier auprès de la commission pour intégrer ou fusionner/refaire un module commun (dont les mainteneurs deviennent co-mainteneurs).
+              </p>
+            </article>
+
+            <article class="lifecycle-card">
+              <span class="lifecycle-step">Technique &amp; Versions</span>
+              <h3>CI allégée, sans limite de version</h3>
+              <p>
+                Aucune limite de version Dolibarr imposée. Les dépôts respectent les règles techniques via une CI Dolibarr allégée, et chaque déposant accepte la validation par un pair.
+              </p>
+            </article>
+
+            <article class="lifecycle-card">
+              <span class="lifecycle-step">Continuité</span>
+              <h3>Archivage &amp; reprise</h3>
+              <p>
+                Un module ayant 2 versions de Dolibarr de retard peut être archivé. S'il subsiste des issues ou PR actives, la commission désigne un nouveau mainteneur (mergeur).
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processus, Commissions & Qualité -->
+    <section id="processus" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Fonctionnement</span>
+          <h2>Commissions, spécifications et standards de release</h2>
+          <p>
+            Une organisation pragmatique pour fluidifier les revues de code, garantir la qualité visuelle des interfaces et assurer la compatibilité des versions.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-num">1</div>
+            <div>
+              <h3>Spécifications &amp; Dénomination</h3>
+              <p>
+                Un fichier par spécification accompagné d'une interface de vote. Le choix du nom des projets et le lancement suivent la méthode éprouvée d'Eoxia, sous délégation des commissions.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-card">
+            <div class="process-num">2</div>
+            <div>
+              <h3>Fluidité des Pull Requests</h3>
+              <p>
+                Pour les PR qui traînent, possibilité de faire appel à la commission. Si le flux dépasse la capacité de revue, la commission mobilise de nouveaux contributeurs pour monter dans la barque.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-card">
+            <div class="process-num">3</div>
+            <div>
+              <h3>Revue UI/UX &amp; Intercompatibilité</h3>
+              <p>
+                Chaque release doit respecter les règles UI/UX définies par le référent avant publication, tout en vérifiant l'intercompatibilité des modules entre eux et une liste de tests par version.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-card">
+            <div class="process-num">4</div>
+            <div>
+              <h3>Adhésion, Présence &amp; LTS</h3>
+              <p>
+                Implication mesurée (repère de 3 présences au DevCamp sur les 3 dernières années, suivi en visio), période de vigilance anti-spam de 3 à 4 mois, et construction du modèle de validation LTS.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gouvernance & Bureau -->
+    <section id="gouvernance" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Gouvernance</span>
+          <h2>Un bureau indépendant et des référents engagés</h2>
+          <p>
+            Des rôles clairs portés par des professionnels reconnus de l'écosystème Dolibarr.
+          </p>
+        </div>
+
+        <div class="governance-callout">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2" style="flex-shrink:0;margin-top:2px;">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <p>
+            <strong>Règle d'indépendance du bureau :</strong> Pour être membre du bureau de <em>Dolibarr Partner Community</em>, il ne faut pas être membre du bureau de l'association Dolibarr historique — afin de garantir une équipe secondaire capable d'apporter un autre regard lors de la création de commissions.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="member-card">
+            <span class="member-role">Président</span>
+            <h3 class="member-name">Laurent MAGNIN</h3>
+            <span class="member-company">EOXIA</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Secrétaire</span>
+            <h3 class="member-name">Romain DESCHAMPS</h3>
+            <span class="member-company">OPEN DSI</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Trésorière</span>
+            <h3 class="member-name">Stéphanie BARROUILLET</h3>
+            <span class="member-company">PRAGMA TECH</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Responsable commissions</span>
+            <h3 class="member-name">Alexandre PHILIS</h3>
+            <span class="member-company">SOLAUV</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Responsable technique</span>
+            <h3 class="member-name">Eric SEIGNE</h3>
+            <span class="member-company">CAP REL</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Référent UI/UX</span>
+            <h3 class="member-name">John BOTTELA</h3>
+            <span class="member-company">TERSANE</span>
+          </article>
+
+          <article class="member-card">
+            <span class="member-role">Responsable LTS</span>
+            <h3 class="member-name">Florian CHARLAIX</h3>
+            <span class="member-company">OPEN DSI</span>
+          </article>
+        </div>
+
+        <div class="partners-strip">
+          <div class="partners-label">Entreprises impliquées dans l'initiative</div>
+          <div class="partners-list">
+            <span class="partner-pill">EOXIA</span>
+            <span class="partner-pill">OPEN DSI</span>
+            <span class="partner-pill">PRAGMA TECH</span>
+            <span class="partner-pill">SOLAUV</span>
+            <span class="partner-pill">CAP REL</span>
+            <span class="partner-pill">TERSANE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Dolibarr Partner Community</strong>
+          <p>
+            Association dédiée à la création, la maintenance et la reconnaissance des modules communautaires Dolibarr libres et gratuits.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#vision">Vision</a></li>
+              <li><a href="#regles">Règles de dépôt</a></li>
+              <li><a href="#processus">Commissions &amp; Qualité</a></li>
+              <li><a href="#gouvernance">Gouvernance</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Domaines</h4>
+            <ul>
+              <li><a href="#accueil">dolibarr-partner-community.org</a></li>
+              <li><a href="#accueil">dolibarr-partner-community.fr</a></li>
+              <li><a href="#accueil">dolibarr-partner-community.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Dolibarr Partner Community — Projets libres pour l'écosystème Dolibarr.</span>
+        <span>Charte &amp; règles communautaires</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
